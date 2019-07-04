@@ -13,7 +13,7 @@ Improved Information Retrieval in Software Engineering](https://www.researchgate
 # Usage
 
 ## Data Preparation
-* Download [Cosbench dataset](https://github.com/BASE-LAB-SJTU/CSES_IR/wiki/CosBench).
+* Download [Cosbench dataset](https://github.com/BASE-LAB-SJTU/CosBench).
 * Set the path of the codebase of CosBench to `Configs.py/origin_codebase_dir`.
 * download the [code stopwords](https://github.com/BASE-LAB-SJTU/CSES_IR/blob/master/src/test/resources/stopwords/codeStopWord) and [english stopwords](https://github.com/BASE-LAB-SJTU/CSES_IR/blob/master/src/test/resources/stopwords/codeQueryStopWord) documents and put them in `nltk_data/corpora/stopwords`. (This path depends on where `nltk` is located.).
 
@@ -34,8 +34,9 @@ Improved Information Retrieval in Software Engineering](https://www.researchgate
    ```  
 
 ## Evaluation
-* Set the path of the QAset of CosBench to `Configs.py/eval_query`.
-* Set the output path of evaluation result to `Configs.py/eval_log`.
+* The Training and Preprocessing is needed before evaluation.
+* Set the path of the QAset of CosBench to `yesearch/configs.py/eval_query`.
+* Set the output path of evaluation result to `yesearch/configs.py/eval_log`.
 * Run:
    ```bash
    python main_yesearch.py --mode eval
