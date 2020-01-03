@@ -1,4 +1,4 @@
-CodeNN/DeepCS of the paper [Deep Code Search](https://guxd.github.io/papers/deepcs.pdf). The code is based on [guxd/deep-code-search](https://github.com/guxd/deep-code-search)， and we added some evaluation code based on our evaluation needs.
+CodeNN/DeepCS of the paper [Deep Code Search](https://guxd.github.io/papers/deepcs.pdf). The code is based on [guxd/deep-code-search](https://github.com/guxd/deep-code-search)， and we added some evaluation code based on our evaluation needs. The author of the paper has updated the code in [Github project](https://github.com/guxd/deep-code-search), and we recommend using this new version.
 
 # Dependency
 > Tested in Ubuntu 16.04
