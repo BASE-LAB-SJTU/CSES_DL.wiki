@@ -1,5 +1,7 @@
 CodeNN/DeepCS of the paper [Deep Code Search](https://guxd.github.io/papers/deepcs.pdf). The code is based on [guxd/deep-code-search](https://github.com/guxd/deep-code-search)， and we added some evaluation code based on our evaluation needs. The author of the paper has updated the code in their [Github project](https://github.com/guxd/deep-code-search), and we recommend using this new version since the code we provide is based on the old version.
 
+In the [experiments](https://github.com/BASE-LAB-SJTU/CosBench#evaluation), because the author did not release the training model at that time, we trained the model ourselves. At present, the author has released a [training model](https://drive.google.com/drive/folders/1HWkJ3nTJqGoWMlyh4sBMgbjuvgLl8bsm), and it should be used afterwards. However, experimental results may vary due to differences in models and potential answers we got.
+
 # Dependency
 > Tested in Ubuntu 16.04
 * Python 3.6
